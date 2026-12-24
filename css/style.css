@@ -39,7 +39,7 @@ body {
   font: 17px/1.6 "Archivo", Arial, sans-serif;
 }
 img { display: block; max-width: 100%; height: auto; }
-a { color: var(--black); text-decoration: underline dashed 1.5px; text-underline-offset: 4px; }
+a { color: var(--black); font-weight: 700; text-decoration: none; }
 a:hover { background: var(--yellow); }
 mark, .title h1, .title h2 { background: var(--yellow); color: inherit; padding: 0.02em 0.18em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--black); outline-offset: 3px; }
@@ -74,7 +74,7 @@ header { padding: 56px 24px 40px; text-align: center; }
 .home .name { font-size: clamp(46px, 9.5vw, 118px); }
 nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; margin-top: 18px; }
 nav a { padding: 8px 6px; font: 700 18px/1.4 var(--type); }
-nav a[aria-current] { background: var(--yellow); text-decoration: none; }
+nav a[aria-current] { background: var(--yellow); }
 
 /* Page title, highlighted */
 .title { text-align: center; margin: 24px auto 48px; }
@@ -98,7 +98,7 @@ nav a[aria-current] { background: var(--yellow); text-decoration: none; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 20px; margin: 0 0 56px; padding: 0; list-style: none; }
 .grid[data-cols="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: 36px; }
 .grid li[hidden] { display: none; }
-.card { display: block; color: inherit; text-decoration: none; }
+.card { display: block; color: inherit; font-weight: 400; text-decoration: none; }
 .card:hover { background: none; }
 .card .pic { display: grid; place-items: center; aspect-ratio: 4 / 3; overflow: hidden; background: var(--gray); border: 1px solid var(--line); }
 .card img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
@@ -157,6 +157,21 @@ figcaption { margin-top: 8px; font-size: 15px; text-align: center; }
 .jobs li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 20px; padding: 12px 0; border-top: 1px solid var(--line); }
 .jobs strong { color: var(--black); }
 
+.outside { margin-bottom: 72px; }
+.outside h2 { margin-bottom: 20px; font-size: 26px; }
+.outside > div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 48px; align-items: start; }
+.outside p { margin: 0; }
+.photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.photos button { display: block; padding: 0; border: 0; background: none; cursor: zoom-in; outline: 6px solid transparent; transition: outline-color .15s; }
+.photos button:hover, .photos button:focus-visible { outline: 6px solid var(--yellow); outline-offset: 0; }
+.photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+
+.viewer { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 24px; border: 0; background: rgb(20 20 20 / .95); cursor: zoom-out; }
+.viewer[open] { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; }
+.viewer img { flex: 0 1 auto; min-height: 0; max-width: 100%; object-fit: contain; }
+.viewer p { flex: none; max-width: 62ch; margin: 0; padding: 6px 12px; background: var(--yellow); color: var(--black); font: 700 18px/1.45 var(--type); text-align: center; }
+.viewer button { position: absolute; top: 16px; right: 16px; padding: 10px 16px; border: 0; background: var(--yellow); color: var(--black); font: 700 17px/1.4 var(--type); cursor: pointer; }
+
 footer { padding: 32px 24px; background: var(--gray); border-top: 1px solid var(--line); text-align: center; }
 footer p { margin: 0; }
 footer a { font-weight: 700; }
@@ -167,7 +182,7 @@ footer a { font-weight: 700; }
   .gallery.many img, .gallery.many video { height: auto; max-height: 420px; }
   header { padding: 36px 16px 24px; }
   .wrap { padding-left: 16px; padding-right: 16px; }
-  .hello, .about, .lead, .columns { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .hello, .about, .lead, .columns, .outside > div { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .hello { margin-bottom: 56px; padding: 0 16px; text-align: center; justify-items: center; }
   .about img { max-width: 300px; margin: 0 auto; }
   .grid, .grid[data-cols="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }

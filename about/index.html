@@ -6,7 +6,7 @@
   <title>About | Kelly Cai</title>
   <meta name="description" content="About Kelly Cai, a mechanical engineering student at USC.">
   <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/style.css?v=4">
+  <link rel="stylesheet" href="../css/style.css?v=5">
 </head>
 <body>
 <div class="page">
@@ -26,6 +26,7 @@
         <img src="../img/headshot.jpg" alt="Kelly Cai">
         <div>
           <p>I'm a Mechanical Engineering student at the University of Southern California, passionate about product design and human-centered, sustainable robotics. I'm especially interested in robotics and dynamic controls for agtech and biotech.</p>
+          <p>I'm the President of the American Society of Mechanical Engineers (ASME) at USC, a chapter I refounded after four years of inactivity. I'm also a chapter officer for QuEST (Queers in Engineering, Science and Technology), the oSTEM chapter at USC. Engaging with my community and building resources that will help future students and generations has been one of the greatest privileges I've had as a student.</p>
 
           <h2>Education</h2>
           <ul class="jobs">
@@ -41,22 +42,39 @@
             <li><span><strong>Student Engineer</strong><br>3D For Everyone, Los Angeles, CA</span><span>Jan – Jul 2025</span></li>
             <li><span><strong>Student Researcher</strong><br>Antarctic Science for a Sustainable Future, Queensland, Australia</span><span>Jun – Jul 2024</span></li>
           </ul>
-
-          <h2>Outside of class</h2>
-          <ul class="jobs">
-            <li><span><strong>Reviving ASME at USC</strong><br>I'm a co-founder bringing back USC's chapter of the American Society of Mechanical Engineers.</span></li>
-            <li><span><strong>Backpacking</strong><br>I'm a backpacking guide with SC Outfitters, USC's outdoors club.</span></li>
-            <li><span><strong>Hacky sack</strong><br>I'm an avid hacky sacker and president of Hacky Sack at USC.</span></li>
-            <li><span><strong>Film</strong><br>I'm an A24 cinephile. In fall 2026, I was the production designer on a student film for the Asian Pacific Cinema Association.</span></li>
-          </ul>
         </div>
       </div>
+
+      <section class="outside">
+        <h2>Outside of class</h2>
+        <div>
+          <p>You can usually find me outdoors or in a hacky sack circle. I'm a backpacking guide with SC Outfitters, USC's outdoors club, and president of Hacky Sack at USC. I'm also an A24 movie enjoyer.</p>
+          <div class="photos">
+            <button type="button" aria-haspopup="dialog" data-caption="At the 2026 O4U Conference in Minneapolis, empowering queer and LGBTQ+ STEM voices and mentorship">
+              <img src="../img/about/o4u.jpg" alt="Kelly and three friends smiling in front of an Out for Undergrad backdrop" style="object-position: 50% 60%">
+            </button>
+            <button type="button" aria-haspopup="dialog" data-caption="With my ASME team at the 2026 ASME Student Leader Weekend">
+              <img src="../img/about/asme.jpg" alt="Kelly and five ASME teammates in USC shirts and conference badges">
+            </button>
+            <button type="button" aria-haspopup="dialog" data-caption="Carcamped the Dolomites this past summer and got to see Schlern!">
+              <img src="../img/about/dolomites.jpg" alt="Kelly with a backpack, pointing up at a rocky mountain above a campsite" style="object-position: 35% 50%">
+            </button>
+          </div>
+        </div>
+      </section>
     </div>
+
+    <dialog class="viewer" aria-label="Photo">
+      <button type="button">Close</button>
+      <img alt="">
+      <p></p>
+    </dialog>
   </main>
 
   <footer>
     <p><a href="mailto:kellyqcai@gmail.com">kellyqcai@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/cai-kelly">LinkedIn</a></p>
   </footer>
 </div>
+<script src="../js/photos.js"></script>
 </body>
 </html>
