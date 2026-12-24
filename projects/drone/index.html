@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini FPV Drone Reverse Engineering | Kelly Cai</title>
+  <meta name="description" content="A full CAD replica of a Holy Stone Mini FPV drone, modeled in Siemens NX from caliper measurements. This was a team final project for AME 308 at USC. I designed the camera module and ran the finite element analysis (FEA).">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/style.css?v=3">
+</head>
+<body>
+<div class="page">
+  <header>
+    <a class="name" href="../../index.html">Kelly Cai</a>
+    <nav aria-label="Main">
+      <a href="../../index.html">Home</a>
+      <a href="../../projects/index.html">All Projects</a>
+      <a href="../../about/index.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="wrap project">
+      <div class="title"><h1>Mini FPV Drone Reverse Engineering</h1></div>
+
+      <div class="lead">
+        <figure><img src="../../img/projects/drone-assembly.jpg" alt="CAD assembly of the red, white and black drone with four guarded propellers"></figure>
+        <div>
+          <h2>Overview</h2>
+          <p>A full CAD replica of a Holy Stone Mini FPV drone, modeled in Siemens NX from caliper measurements. This was a team final project for AME 308 at USC. I designed the camera module and ran the finite element analysis (FEA).</p>
+          <dl class="facts">
+            <dt>Role</dt><dd>Camera design and FEA</dd>
+            <dt>Course</dt><dd>AME 308, Fall 2026</dd>
+            <dt>Team</dt><dd>5 people</dd>
+            <dt>Tools</dt><dd>Siemens NX</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <figure><img src="../../img/projects/drone-camera.jpg" alt="CAD model of the camera housing with its pivot hole" loading="lazy"><figcaption>Camera module</figcaption></figure>
+        <figure><img src="../../img/projects/drone-camera-drawing.jpg" alt="Engineering drawing of the camera housing" loading="lazy"><figcaption>Camera drawing</figcaption></figure>
+        <figure><img src="../../img/projects/drone-fea.jpg" alt="FEA stress plot of the battery housing, mostly blue with low stress" loading="lazy"><figcaption>FEA stress result</figcaption></figure>
+        <figure><video src="../../img/projects/drone-motion.mp4" poster="../../img/projects/drone-motion.jpg" aria-label="Animation of the four propellers spinning in the motion study" controls loop muted playsinline preload="metadata"></video><figcaption>Motion study</figcaption></figure>
+      </div>
+
+      <div class="columns">
+        <section>
+        <h2>Plan</h2>
+        <ul>
+          <li>Measure the real drone and model every part at about 1:1 scale, with engineering drawings that use GD&amp;T.</li>
+          <li>Design the camera module: an ABS housing with a 9.8 mm outer rim that pivots about 90° on the drone body.</li>
+          <li>Run an FEA on the battery housing under gravity and a hypothetical 0.03 N payload.</li>
+          <li>Calculate mass and materials, and run a motion study of the four propellers.</li>
+        </ul>
+        </section>
+        <section>
+        <h2>Results</h2>
+        <ul>
+          <li>Completed the camera model and drawing, at about 0.9 g.</li>
+          <li>Found a peak stress of 0.0137 MPa in the FEA, far below the yield strength of ABS. Refining the mesh to about 250,000 nodes changed the averaged stress by only 1.17%.</li>
+          <li>As a team, delivered a fully constrained 41-part assembly with a total mass of 22.2 g.</li>
+          <li>The team motion study showed the propellers spinning at 5,000 RPM without interference.</li>
+        </ul>
+        </section>
+      </div>
+    </article>
+
+    <section class="skills">
+      <div class="wrap">
+        <h2>Top skills used</h2>
+        <ul>
+          <li>Siemens NX</li>
+          <li>Finite Element Analysis</li>
+          <li>GD&amp;T</li>
+          <li>Reverse Engineering</li>
+          <li>Engineering Drawings</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap more">
+      <h2>Other projects</h2>
+      <ul class="grid" data-cols="4">
+        <li data-group="research">
+          <a class="card" href="../../projects/blossom/index.html">
+            <span class="pic"><img src="../../img/projects/blossom-front.jpg" alt="" loading="lazy"></span>
+            <strong>Blossom Hardware Compartment</strong>
+            <small>Research</small>
+          </a>
+        </li>
+        <li data-group="research">
+          <a class="card" href="../../projects/scoop/index.html">
+            <span class="pic"><img src="../../img/projects/scoop-cad.jpg" alt="" loading="lazy"></span>
+            <strong>Subsea Gripper Sediment Scoop</strong>
+            <small>Research</small>
+          </a>
+        </li>
+        <li data-group="student-teams">
+          <a class="card" href="../../projects/bellypan/index.html">
+            <span class="pic"><img src="../../img/projects/assembly.jpg" alt="" loading="lazy"></span>
+            <strong>FRC Bellypan</strong>
+            <small>Student Teams</small>
+          </a>
+        </li>
+        <li data-group="personal">
+          <a class="card" href="../../projects/soap-holder/index.html">
+            <span class="pic"><img src="../../img/projects/soap-photo.jpg" alt="" loading="lazy" style="object-position: 50% 88%"></span>
+            <strong>Dish Soap &amp; Sponge Holder</strong>
+            <small>Personal</small>
+          </a>
+        </li>
+      </ul>
+      <p class="center"><a class="button" href="../../projects/index.html">All projects</a></p>
+    </section>
+
+    <div class="wrap prevnext">
+      <a href="../../projects/hcc/index.html">← HCC Mounts &amp; Clamp</a>
+      <a href="../../projects/gauntlet/index.html">Ember Celica Gauntlet Prop →</a>
+    </div>
+  </main>
+
+  <footer>
+    <p><a href="mailto:kellyqcai@gmail.com">kellyqcai@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/cai-kelly">LinkedIn</a></p>
+  </footer>
+</div>
+</body>
+</html>
