@@ -23,7 +23,7 @@ Open `projects/<name>/index.html` and change the text or images.
 
 ## Add a project
 1. Copy an existing folder in `projects/` and edit its `index.html`.
-2. Copy a card in `projects/index.html`, then update the link, image, name and `data-group` (`research`, `student-teams` or `personal`).
+2. Copy a card in `projects/index.html`, then update the link, image, name and `data-group` (`internships`, `research`, `student-teams` or `personal`).
 
 ## After changing the CSS
 Browsers keep a saved copy of the stylesheet for a few minutes. To show a change right away, raise the number in `style.css?v=5` in every HTML file.
