@@ -14,10 +14,9 @@ Kelly Cai's portfolio. Plain HTML and CSS: no Jekyll, no build step. GitHub Page
 ## Edit a project
 Open `projects/<name>/index.html` and change the text or images.
 
-## Add photos to HCC
-1. Put the images in `img/projects/`.
-2. In the project page, follow the comment marked `ADD PHOTOS`.
-3. In `projects/index.html`, replace that card's `<span class="soon">` with an `<img>` like the other cards.
+## Add photos or video
+1. Put the files in `img/projects/`.
+2. In the project page, copy a `<figure>` inside `<div class="gallery">` and update the file name, `alt` text and caption.
 
 ## Add a project
 1. Copy an existing folder in `projects/` and edit its `index.html`.
