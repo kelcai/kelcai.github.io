@@ -1,7 +1,65 @@
----
-layout: home
-pagination: 
-  enabled: true
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelly Cai | Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Kelly Cai, a mechanical engineering student at USC.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+<div class="page">
+  <header>
+    <a class="name" href="index.html">Kelly Cai</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="projects/index.html">All Projects</a>
+      <a href="about/index.html">About</a>
+    </nav>
+  </header>
 
-<!-- BLANK -->
+  <main>
+    <section class="hello">
+      <img src="img/headshot.jpg" alt="Kelly Cai">
+      <div>
+        <h1>Hello, I'm a mechanical engineering student at USC.</h1>
+        <p class="accent">I'm passionate about product design and human-centered, sustainable robotics.</p>
+        <a class="button" href="projects/index.html">See all projects</a>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="title"><h2>Selected projects</h2></div>
+      <ul class="grid">
+        <li data-group="student-teams">
+          <a class="card" href="projects/puckbot/index.html">
+            <span class="pic"><img src="img/projects/puckbot-cad.jpg" alt="" loading="lazy"></span>
+            <strong>Puckbot Air Hockey Robot</strong>
+            <small>Student Teams</small>
+          </a>
+        </li>
+        <li data-group="research">
+          <a class="card" href="projects/blossom/index.html">
+            <span class="pic"><img src="img/projects/blossom-cad.jpg" alt="" loading="lazy"></span>
+            <strong>Blossom Hardware Compartment</strong>
+            <small>Research</small>
+          </a>
+        </li>
+        <li data-group="research">
+          <a class="card" href="projects/scoop/index.html">
+            <span class="pic"><img src="img/projects/scoop-cad.jpg" alt="" loading="lazy"></span>
+            <strong>Subsea Gripper Sediment Scoop</strong>
+            <small>Research</small>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="mailto:kellyqcai@gmail.com">kellyqcai@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/cai-kelly">LinkedIn</a></p>
+  </footer>
+</div>
+</body>
+</html>
