@@ -23,4 +23,4 @@ Open `projects/<name>/index.html` and change the text or images.
 2. Copy a card in `projects/index.html`, then update the link, image, name and `data-group` (`research`, `student-teams` or `personal`).
 
 ## After changing the CSS
-Browsers keep a saved copy of the stylesheet for a few minutes. To show a change right away, raise the number in `style.css?v=2` in every HTML file.
+Browsers keep a saved copy of the stylesheet for a few minutes. To show a change right away, raise the number in `style.css?v=3` in every HTML file.
