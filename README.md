@@ -9,6 +9,7 @@ Kelly Cai's portfolio. Plain HTML and CSS: no Jekyll, no build step. GitHub Page
 | `projects/<name>/index.html` | One page per project |
 | `about/index.html` | About page |
 | `css/style.css` | All styling; colors are at the top |
+| `js/hackysack.js` | The hacky sack on the home page |
 | `img/projects/` | Project images |
 
 ## Edit a project
@@ -23,4 +24,4 @@ Open `projects/<name>/index.html` and change the text or images.
 2. Copy a card in `projects/index.html`, then update the link, image, name and `data-group` (`research`, `student-teams` or `personal`).
 
 ## After changing the CSS
-Browsers keep a saved copy of the stylesheet for a few minutes. To show a change right away, raise the number in `style.css?v=3` in every HTML file.
+Browsers keep a saved copy of the stylesheet for a few minutes. To show a change right away, raise the number in `style.css?v=4` in every HTML file.

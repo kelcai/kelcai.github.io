@@ -6,7 +6,7 @@
   <title>Mini FPV Drone Reverse Engineering | Kelly Cai</title>
   <meta name="description" content="A full CAD replica of a Holy Stone Mini FPV drone, modeled in Siemens NX from caliper measurements. This was a team final project for AME 308 at USC. I designed the camera module and ran the finite element analysis (FEA).">
   <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../css/style.css?v=3">
+  <link rel="stylesheet" href="../../css/style.css?v=4">
 </head>
 <body>
 <div class="page">
@@ -37,7 +37,7 @@
         </div>
       </div>
 
-      <div class="gallery">
+      <div class="gallery many">
         <figure><img src="../../img/projects/drone-camera.jpg" alt="CAD model of the camera housing with its pivot hole" loading="lazy"><figcaption>Camera module</figcaption></figure>
         <figure><img src="../../img/projects/drone-camera-drawing.jpg" alt="Engineering drawing of the camera housing" loading="lazy"><figcaption>Camera drawing</figcaption></figure>
         <figure><img src="../../img/projects/drone-fea.jpg" alt="FEA stress plot of the battery housing, mostly blue with low stress" loading="lazy"><figcaption>FEA stress result</figcaption></figure>
@@ -59,6 +59,7 @@
         <ul>
           <li>Completed the camera model and drawing, at about 0.9 g.</li>
           <li>Found a peak stress of 0.0137 MPa in the FEA, far below the yield strength of ABS. Refining the mesh to about 250,000 nodes changed the averaged stress by only 1.17%.</li>
+          <li>Found a maximum displacement of just 0.000152 mm.</li>
           <li>As a team, delivered a fully constrained 41-part assembly with a total mass of 22.2 g.</li>
           <li>The team motion study showed the propellers spinning at 5,000 RPM without interference.</li>
         </ul>

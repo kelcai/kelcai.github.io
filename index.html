@@ -6,7 +6,7 @@
   <title>Kelly Cai | Mechanical Engineering Portfolio</title>
   <meta name="description" content="Portfolio of Kelly Cai, a mechanical engineering student at USC.">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body class="home">
 <div class="page">
@@ -23,8 +23,8 @@
     <section class="hello">
       <img src="img/headshot.jpg" alt="Kelly Cai">
       <div>
-        <h1>Hello, I'm a mechanical engineering student at USC.</h1>
-        <p class="accent">I'm passionate about product design and human-centered, sustainable robotics.</p>
+        <h1>Hello, I'm a <mark>mechanical engineering</mark> student at USC.</h1>
+        <p class="accent">I'm passionate about product design and <mark>human-centered</mark>, sustainable robotics.</p>
         <a class="button" href="projects/index.html">See all projects</a>
       </div>
     </section>
@@ -39,11 +39,11 @@
             <small>Student Teams</small>
           </a>
         </li>
-        <li data-group="research">
-          <a class="card" href="projects/blossom/index.html">
-            <span class="pic"><img src="img/projects/blossom-front.jpg" alt="" loading="lazy"></span>
-            <strong>Blossom Hardware Compartment</strong>
-            <small>Research</small>
+        <li data-group="student-teams">
+          <a class="card" href="projects/jeeves/index.html">
+            <span class="pic"><img src="img/projects/jeeves-move.jpg" alt="" loading="lazy"></span>
+            <strong>Jeeves Bed-Making Microrobot</strong>
+            <small>Student Teams</small>
           </a>
         </li>
         <li data-group="research">
@@ -55,11 +55,27 @@
         </li>
       </ul>
     </section>
+
+    <section class="kick">
+      <p class="kick-text">Off the clock, I'm an avid <mark>hacky sacker</mark>, backpacking guide and A24 cinephile. <a href="about/index.html">More about me</a></p>
+      <p class="kick-score" aria-live="polite">Click the sack to keep it up!</p>
+      <div class="kick-zone">
+        <button class="sack" type="button" aria-label="Kick the hacky sack">
+          <svg viewBox="0 0 72 72" aria-hidden="true">
+            <circle cx="36" cy="36" r="34" fill="#ffe600"/>
+            <path d="M36 21 50 31 45 48H27L22 31Z" fill="#141414"/>
+            <path d="M36 21V2M50 31 68 25M45 48 56 63M27 48 16 63M22 31 4 25" stroke="#141414" stroke-width="2.5" stroke-dasharray="4 3" fill="none"/>
+            <circle cx="36" cy="36" r="34" fill="none" stroke="#141414" stroke-width="3"/>
+          </svg>
+        </button>
+      </div>
+    </section>
   </main>
 
   <footer>
     <p><a href="mailto:kellyqcai@gmail.com">kellyqcai@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/cai-kelly">LinkedIn</a></p>
   </footer>
 </div>
+<script src="js/hackysack.js"></script>
 </body>
 </html>
